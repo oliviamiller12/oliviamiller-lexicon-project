@@ -1,0 +1,9 @@
+This project was really fun! Honestly I found Lexicon part 2 more enjoyable than Lexicon part 1, and it wasn't as hard
+as I expected. I started working on it early which I think was a very good choice, cause it meant I was able to get
+suggestCorrections done on Sunday and not have to worry about a time crunch with getting matchRegex to work. I was
+pretty proud of my solution for suggestCorrections and the fact that I was able to get it done so early. The most
+challenging part of the project this week was honestly implementing the extra credit in the remove method. This was very
+frustrating because I didn't realize that my problem was coming from how I had implemented the removeChild method in
+LexiconNode, and so I could not understand why it wasn't working. Next time I might try to focus more on just getting
+a solution that works, rather than the most elegant/efficient solution as my first draft, cause I got a bit stuck
+on certain methods just because I was refusing to go about them any other way.

@@ -1,0 +1,9 @@
+I knew this project would be challenging, and I'd say it's lived up to its reputation so far! Implementing LexiconNode
+went pretty smoothly, but I had a bit of trouble wrapping my head around some of the recursive methods in LexiconTrie
+(such as containsWord, containsPrefix, and addWord). I think I was having trouble tracing through how the recursion
+would work without getting overwhelmed. I also did not realize I could pass information to my methods through parameters
+and was getting confused about storing it, since without using parameters I'd probably have to use an instance variable.
+Once I figured that out it helped quite a bit. It was definitely satisfying once I got those methods working too! The
+last thing I had trouble with was the "I love computer science" test case from the autograder. When I test that phrase
+manually TextLexicon tells me it has too many parameters, and I am still not sure how I could code anything in
+LexiconTrie that would change that.
